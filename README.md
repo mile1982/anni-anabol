@@ -32,14 +32,15 @@ Icons neu erzeugen: `node tools/make-icons.mjs`
 
 ## Veröffentlichen (GitHub Pages)
 
-1. Neues GitHub-Repo `anni-anabol` anlegen (öffentlich, oder privat mit Pages-Plan).
-2. Pushen:
-   ```powershell
-   git remote add origin https://github.com/DEIN-NAME/anni-anabol.git
-   git push -u origin main
-   ```
-3. Repo → *Settings → Pages* → *Deploy from a branch* → `main` / `/ (root)`.
-4. Nach 1–2 Minuten läuft die App unter `https://DEIN-NAME.github.io/anni-anabol/`.
+Die App läuft unter **https://mile1982.github.io/anni-anabol/** (Repo `mile1982/anni-anabol`, Pages aus `main`).
+
+Nach Änderungen: committen, `CACHE` in `sw.js` erhöhen, dann
+
+```powershell
+bash tools/publish.sh "Kurze Beschreibung"
+```
+
+Das Skript veröffentlicht den Stand von `main` ohne Notizen und Rohgrafiken (`PLAN.md`, `SITZUNGSNOTIZEN.md`, `assets/raw`) und mit der anonymen GitHub-Adresse als Autor. Nach 1–2 Minuten ist die neue Version online.
 
 **Auf dem iPhone:** Adresse in **Safari** öffnen → *Teilen* → *Zum Home-Bildschirm*. Ab jetzt immer über das Icon starten.
 
