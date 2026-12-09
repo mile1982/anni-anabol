@@ -1,0 +1,22 @@
+name = "anni-anabol-push"
+main = "src/index.js"
+compatibility_date = "2025-10-01"
+
+# Erinnerungen alle 5 Minuten prüfen
+[triggers]
+crons = ["*/5 * * * *"]
+
+# KV-Speicher für die Push-Abos. Die id nach `npx wrangler kv namespace create SUBS` hier eintragen.
+[[kv_namespaces]]
+binding = "SUBS"
+id = "HIER_KV_ID_EINTRAGEN"
+
+[vars]
+VAPID_PUBLIC_KEY = "BM_59a_84Xp7vqxvBAWB0E8NyjUAQtD_J9DCyZPUtuefdAZblbey0YS19eoJOR9xwDEfQX8zDUw0Wa5W2MuuuyA"
+# Apple verlangt eine echte https- oder mailto-Adresse – am besten die GitHub-Pages-Adresse der App
+VAPID_SUBJECT = "https://DEIN-GITHUB-NAME.github.io/anni-anabol/"
+# Optional: nur Anfragen von der App erlauben, z. B. "https://DEIN-GITHUB-NAME.github.io"
+ALLOWED_ORIGIN = "*"
+
+# Der private Schlüssel ist ein Secret (nicht hier!):
+#   npx wrangler secret put VAPID_PRIVATE_JWK

@@ -1,0 +1,721 @@
+{
+ "anims": {
+  "idle": {
+   "file": "anni-idle.png",
+   "w": 19,
+   "h": 44,
+   "frames": 4,
+   "fps": 4,
+   "mode": "loop",
+   "ax": 10,
+   "ay": 44,
+   "hx": 6,
+   "hy": 4
+  },
+  "walk": {
+   "file": "anni-walk.png",
+   "w": 24,
+   "h": 45,
+   "frames": 8,
+   "fps": 12,
+   "mode": "loop",
+   "ax": 10,
+   "ay": 45,
+   "hx": 6,
+   "hy": 3
+  },
+  "flex": {
+   "file": "anni-flex.png",
+   "w": 28,
+   "h": 46,
+   "frames": 9,
+   "fps": 6,
+   "mode": "pingpong",
+   "ax": 11,
+   "ay": 46,
+   "hx": 8,
+   "hy": 4
+  },
+  "cheer": {
+   "file": "anni-cheer.png",
+   "w": 30,
+   "h": 47,
+   "frames": 9,
+   "fps": 10,
+   "mode": "loop",
+   "ax": 14,
+   "ay": 47,
+   "hx": 10,
+   "hy": 5
+  },
+  "crunch": {
+   "file": "anni-crunch.png",
+   "w": 61,
+   "h": 30,
+   "frames": 9,
+   "fps": 7,
+   "mode": "pingpong",
+   "ax": 31,
+   "ay": 30,
+   "hx": 5,
+   "hy": 20
+  },
+  "plank": {
+   "file": "anni-plank.png",
+   "w": 62,
+   "h": 41,
+   "frames": 9,
+   "fps": 4,
+   "mode": "pingpong",
+   "ax": 31,
+   "ay": 41,
+   "hx": 4,
+   "hy": 29
+  },
+  "glutebridge": {
+   "file": "anni-glutebridge.png",
+   "w": 59,
+   "h": 21,
+   "frames": 9,
+   "fps": 6,
+   "mode": "pingpong",
+   "ax": 30,
+   "ay": 21,
+   "hx": 4,
+   "hy": 8
+  },
+  "hipthrust": {
+   "file": "anni-hipthrust.png",
+   "w": 55,
+   "h": 50,
+   "frames": 9,
+   "fps": 6,
+   "mode": "pingpong",
+   "ax": 29,
+   "ay": 50,
+   "hx": 20,
+   "hy": 7
+  },
+  "dips": {
+   "file": "anni-dips.png",
+   "w": 52,
+   "h": 56,
+   "frames": 9,
+   "fps": 6,
+   "mode": "pingpong",
+   "ax": 30,
+   "ay": 56,
+   "hx": 18,
+   "hy": 11
+  },
+  "splitsquat": {
+   "file": "anni-splitsquat.png",
+   "w": 35,
+   "h": 45,
+   "frames": 9,
+   "fps": 6,
+   "mode": "pingpong",
+   "ax": 17,
+   "ay": 45,
+   "hx": 14,
+   "hy": 3
+  },
+  "inclinepushup": {
+   "file": "anni-inclinepushup.png",
+   "w": 53,
+   "h": 52,
+   "frames": 9,
+   "fps": 7,
+   "mode": "pingpong",
+   "ax": 26,
+   "ay": 52,
+   "hx": 35,
+   "hy": 3
+  },
+  "boxjump": {
+   "file": "anni-boxjump.png",
+   "w": 44,
+   "h": 55,
+   "frames": 7,
+   "fps": 7,
+   "mode": "pingpong",
+   "ax": 21,
+   "ay": 55,
+   "hx": 12,
+   "hy": 12
+  },
+  "stepup": {
+   "file": "anni-stepup.png",
+   "w": 34,
+   "h": 50,
+   "frames": 9,
+   "fps": 6,
+   "mode": "pingpong",
+   "ax": 17,
+   "ay": 50,
+   "hx": 4,
+   "hy": 10
+  },
+  "gobletsquat": {
+   "file": "anni-gobletsquat.png",
+   "w": 25,
+   "h": 45,
+   "frames": 9,
+   "fps": 6,
+   "mode": "pingpong",
+   "ax": 12,
+   "ay": 45,
+   "hx": 8,
+   "hy": 3
+  },
+  "shoulderpress": {
+   "file": "anni-shoulderpress.png",
+   "w": 30,
+   "h": 45,
+   "frames": 9,
+   "fps": 6,
+   "mode": "pingpong",
+   "ax": 15,
+   "ay": 45,
+   "hx": 9,
+   "hy": 5
+  },
+  "kbswing": {
+   "file": "anni-kbswing.png",
+   "w": 37,
+   "h": 46,
+   "frames": 9,
+   "fps": 8,
+   "mode": "pingpong",
+   "ax": 17,
+   "ay": 46,
+   "hx": 18,
+   "hy": 6
+  },
+  "rdl": {
+   "file": "anni-rdl.png",
+   "w": 21,
+   "h": 43,
+   "frames": 9,
+   "fps": 6,
+   "mode": "pingpong",
+   "ax": 9,
+   "ay": 43,
+   "hx": 5,
+   "hy": 3
+  },
+  "gorillarow": {
+   "file": "anni-gorillarow.png",
+   "w": 33,
+   "h": 45,
+   "frames": 9,
+   "fps": 6,
+   "mode": "pingpong",
+   "ax": 17,
+   "ay": 45,
+   "hx": 20,
+   "hy": 5
+  },
+  "blockpushup": {
+   "file": "anni-blockpushup.png",
+   "w": 52,
+   "h": 39,
+   "frames": 9,
+   "fps": 7,
+   "mode": "pingpong",
+   "ax": 24,
+   "ay": 39,
+   "hx": 5,
+   "hy": 28
+  },
+  "deadbug": {
+   "file": "anni-deadbug.png",
+   "w": 50,
+   "h": 42,
+   "frames": 9,
+   "fps": 5,
+   "mode": "pingpong",
+   "ax": 24,
+   "ay": 42,
+   "hx": 20,
+   "hy": 11
+  },
+  "reverselunge": {
+   "file": "anni-reverselunge.png",
+   "w": 24,
+   "h": 44,
+   "frames": 9,
+   "fps": 6,
+   "mode": "pingpong",
+   "ax": 11,
+   "ay": 44,
+   "hx": 8,
+   "hy": 3
+  },
+  "cd_roll": {
+   "file": "anni-cd_roll.png",
+   "w": 55,
+   "h": 49,
+   "frames": 9,
+   "fps": 4,
+   "mode": "pingpong",
+   "ax": 26,
+   "ay": 49,
+   "hx": 30,
+   "hy": 3
+  },
+  "cd_quads": {
+   "file": "anni-cd_quads.png",
+   "w": 48,
+   "h": 23,
+   "frames": 9,
+   "fps": 4,
+   "mode": "pingpong",
+   "ax": 25,
+   "ay": 23,
+   "hx": 7,
+   "hy": 15
+  },
+  "cd_glutes": {
+   "file": "anni-cd_glutes.png",
+   "w": 47,
+   "h": 49,
+   "frames": 9,
+   "fps": 4,
+   "mode": "pingpong",
+   "ax": 24,
+   "ay": 49,
+   "hx": 13,
+   "hy": 3
+  },
+  "cd_calves": {
+   "file": "anni-cd_calves.png",
+   "w": 55,
+   "h": 49,
+   "frames": 9,
+   "fps": 4,
+   "mode": "pingpong",
+   "ax": 29,
+   "ay": 49,
+   "hx": 16,
+   "hy": 7
+  },
+  "cd_back": {
+   "file": "anni-cd_back.png",
+   "w": 48,
+   "h": 23,
+   "frames": 9,
+   "fps": 4,
+   "mode": "pingpong",
+   "ax": 23,
+   "ay": 23,
+   "hx": 4,
+   "hy": 16
+  },
+  "wu_march": {
+   "file": "anni-wu_march.png",
+   "w": 28,
+   "h": 47,
+   "frames": 9,
+   "fps": 8,
+   "mode": "pingpong",
+   "ax": 12,
+   "ay": 47,
+   "hx": 8,
+   "hy": 5
+  },
+  "wu_arms": {
+   "file": "anni-wu_arms.png",
+   "w": 29,
+   "h": 46,
+   "frames": 9,
+   "fps": 7,
+   "mode": "loop",
+   "ax": 13,
+   "ay": 46,
+   "hx": 10,
+   "hy": 4
+  },
+  "wu_hips": {
+   "file": "anni-wu_hips.png",
+   "w": 22,
+   "h": 45,
+   "frames": 9,
+   "fps": 6,
+   "mode": "loop",
+   "ax": 11,
+   "ay": 45,
+   "hx": 8,
+   "hy": 3
+  },
+  "wu_squat": {
+   "file": "anni-wu_squat.png",
+   "w": 28,
+   "h": 45,
+   "frames": 9,
+   "fps": 6,
+   "mode": "pingpong",
+   "ax": 11,
+   "ay": 45,
+   "hx": 8,
+   "hy": 3
+  },
+  "wu_catcow": {
+   "file": "anni-wu_catcow.png",
+   "w": 41,
+   "h": 40,
+   "frames": 9,
+   "fps": 4,
+   "mode": "pingpong",
+   "ax": 21,
+   "ay": 40,
+   "hx": 26,
+   "hy": 3
+  }
+ },
+ "buddy": {
+  "anims": {
+   "idle": {
+    "file": "buddy-idle.png",
+    "w": 20,
+    "h": 44,
+    "frames": 4,
+    "fps": 4,
+    "mode": "loop",
+    "ax": 11,
+    "ay": 44,
+    "hx": 11,
+    "hy": 4
+   },
+   "walk": {
+    "file": "buddy-walk.png",
+    "w": 21,
+    "h": 44,
+    "frames": 8,
+    "fps": 12,
+    "mode": "loop",
+    "ax": 9,
+    "ay": 44,
+    "hx": 9,
+    "hy": 3
+   },
+   "cheer": {
+    "file": "buddy-cheer.png",
+    "w": 38,
+    "h": 47,
+    "frames": 9,
+    "fps": 10,
+    "mode": "loop",
+    "ax": 19,
+    "ay": 47,
+    "hx": 19,
+    "hy": 4
+   },
+   "sit": {
+    "file": "buddy-sit.png",
+    "w": 38,
+    "h": 40,
+    "frames": 9,
+    "fps": 5,
+    "mode": "pingpong",
+    "ax": 19,
+    "ay": 40,
+    "hx": 19,
+    "hy": 6
+   },
+   "crunch": {
+    "file": "buddy-crunch.png",
+    "w": 55,
+    "h": 28,
+    "frames": 9,
+    "fps": 7,
+    "mode": "pingpong",
+    "ax": 28,
+    "ay": 28,
+    "hx": 6,
+    "hy": 11
+   },
+   "plank": {
+    "file": "buddy-plank.png",
+    "w": 55,
+    "h": 28,
+    "frames": 9,
+    "fps": 4,
+    "mode": "pingpong",
+    "ax": 28,
+    "ay": 28,
+    "hx": 4,
+    "hy": 20
+   },
+   "glutebridge": {
+    "file": "buddy-glutebridge.png",
+    "w": 59,
+    "h": 34,
+    "frames": 9,
+    "fps": 6,
+    "mode": "pingpong",
+    "ax": 29,
+    "ay": 34,
+    "hx": 4,
+    "hy": 19
+   },
+   "hipthrust": {
+    "file": "buddy-hipthrust.png",
+    "w": 49,
+    "h": 49,
+    "frames": 9,
+    "fps": 6,
+    "mode": "pingpong",
+    "ax": 25,
+    "ay": 49,
+    "hx": 20,
+    "hy": 4
+   },
+   "dips": {
+    "file": "buddy-dips.png",
+    "w": 45,
+    "h": 45,
+    "frames": 9,
+    "fps": 6,
+    "mode": "pingpong",
+    "ax": 27,
+    "ay": 45,
+    "hx": 20,
+    "hy": 3
+   },
+   "splitsquat": {
+    "file": "buddy-splitsquat.png",
+    "w": 36,
+    "h": 46,
+    "frames": 9,
+    "fps": 6,
+    "mode": "pingpong",
+    "ax": 17,
+    "ay": 46,
+    "hx": 17,
+    "hy": 3
+   },
+   "inclinepushup": {
+    "file": "buddy-inclinepushup.png",
+    "w": 56,
+    "h": 50,
+    "frames": 9,
+    "fps": 7,
+    "mode": "pingpong",
+    "ax": 28,
+    "ay": 50,
+    "hx": 40,
+    "hy": 3
+   },
+   "boxjump": {
+    "file": "buddy-boxjump.png",
+    "w": 42,
+    "h": 55,
+    "frames": 5,
+    "fps": 7,
+    "mode": "pingpong",
+    "ax": 22,
+    "ay": 55,
+    "hx": 20,
+    "hy": 12
+   },
+   "stepup": {
+    "file": "buddy-stepup.png",
+    "w": 35,
+    "h": 47,
+    "frames": 9,
+    "fps": 6,
+    "mode": "pingpong",
+    "ax": 17,
+    "ay": 47,
+    "hx": 10,
+    "hy": 7
+   },
+   "gobletsquat": {
+    "file": "buddy-gobletsquat.png",
+    "w": 26,
+    "h": 45,
+    "frames": 9,
+    "fps": 6,
+    "mode": "pingpong",
+    "ax": 13,
+    "ay": 45,
+    "hx": 13,
+    "hy": 4
+   },
+   "shoulderpress": {
+    "file": "buddy-shoulderpress.png",
+    "w": 31,
+    "h": 44,
+    "frames": 9,
+    "fps": 6,
+    "mode": "pingpong",
+    "ax": 18,
+    "ay": 44,
+    "hx": 15,
+    "hy": 6
+   },
+   "kbswing": {
+    "file": "buddy-kbswing.png",
+    "w": 35,
+    "h": 46,
+    "frames": 9,
+    "fps": 8,
+    "mode": "pingpong",
+    "ax": 17,
+    "ay": 46,
+    "hx": 24,
+    "hy": 6
+   },
+   "rdl": {
+    "file": "buddy-rdl.png",
+    "w": 24,
+    "h": 45,
+    "frames": 9,
+    "fps": 6,
+    "mode": "pingpong",
+    "ax": 11,
+    "ay": 45,
+    "hx": 10,
+    "hy": 3
+   },
+   "gorillarow": {
+    "file": "buddy-gorillarow.png",
+    "w": 33,
+    "h": 44,
+    "frames": 9,
+    "fps": 6,
+    "mode": "pingpong",
+    "ax": 16,
+    "ay": 44,
+    "hx": 25,
+    "hy": 6
+   },
+   "blockpushup": {
+    "file": "buddy-blockpushup.png",
+    "w": 52,
+    "h": 44,
+    "frames": 9,
+    "fps": 7,
+    "mode": "pingpong",
+    "ax": 24,
+    "ay": 44,
+    "hx": 38,
+    "hy": 3
+   },
+   "deadbug": {
+    "file": "buddy-deadbug.png",
+    "w": 48,
+    "h": 30,
+    "frames": 9,
+    "fps": 5,
+    "mode": "pingpong",
+    "ax": 23,
+    "ay": 30,
+    "hx": 4,
+    "hy": 15
+   },
+   "sitcheer": {
+    "file": "buddy-sitcheer.png",
+    "w": 41,
+    "h": 40,
+    "frames": 9,
+    "fps": 9,
+    "mode": "pingpong",
+    "ax": 20,
+    "ay": 40,
+    "hx": 20,
+    "hy": 6
+   },
+   "boxclap": {
+    "file": "buddy-boxclap.png",
+    "w": 36,
+    "h": 40,
+    "frames": 8,
+    "fps": 8,
+    "mode": "pingpong",
+    "ax": 18,
+    "ay": 40,
+    "hx": 18,
+    "hy": 5
+   }
+  }
+ },
+ "room": {
+  "file": "room.png",
+  "w": 180,
+  "h": 150,
+  "box": [
+   0,
+   1,
+   180,
+   149
+  ]
+ },
+ "sofa": {
+  "file": "sofa.png",
+  "w": 84,
+  "h": 44,
+  "box": [
+   5,
+   1,
+   80,
+   36
+  ]
+ },
+ "mat": {
+  "file": "mat.png",
+  "w": 80,
+  "h": 24,
+  "box": [
+   1,
+   0,
+   79,
+   24
+  ]
+ },
+ "mat2": {
+  "file": "mat2.png",
+  "w": 80,
+  "h": 24,
+  "box": [
+   1,
+   0,
+   79,
+   24
+  ]
+ },
+ "box": {
+  "file": "box.png",
+  "w": 14,
+  "h": 17,
+  "box": [
+   0,
+   0,
+   14,
+   17
+  ]
+ },
+ "kb": {
+  "file": "kb.png",
+  "w": 12,
+  "h": 11,
+  "box": [
+   0,
+   0,
+   12,
+   11
+  ]
+ },
+ "blocks": {
+  "file": "blocks.png",
+  "w": 14,
+  "h": 14,
+  "box": [
+   0,
+   0,
+   14,
+   14
+  ]
+ }
+}
